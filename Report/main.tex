@@ -1,0 +1,84 @@
+\documentclass{rapportENSET}
+
+% Format utilise pour les rapports ENSET
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,calc}
+\usepackage[most]{tcolorbox}
+\usepackage{caption}
+\usepackage{pifont}
+\usepackage{listings}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{tabularx}
+\hypersetup{hidelinks}
+
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thetable}{\arabic{table}}
+\definecolor{winblue}{RGB}{0,120,215}
+\definecolor{lightgray}{RGB}{245,245,245}
+\definecolor{darkgray}{RGB}{80,80,80}
+\definecolor{terminalgreen}{RGB}{0,150,0}
+\graphicspath{{images/}}
+
+% Insere automatiquement la capture si elle existe, sinon un cadre.
+\newcommand{\reportfigure}[2]{%
+ \begin{figure}[H]
+ \centering
+ \IfFileExists{images/#1}{%
+  \includegraphics[width=0.82\linewidth,height=5cm,keepaspectratio]{#1}%
+ }{%
+  \fbox{\parbox[c][2.25cm][c]{0.81\textwidth}{%
+    \centering\textcolor{darkgray}{Capture a ajouter :}\\[3pt]
+    \texttt{\detokenize{#1}}%
+  }}%
+ }
+ \caption{#2}
+ \end{figure}%
+}
+
+
+\lstset{%
+ basicstyle=\footnotesize\ttfamily,
+ backgroundcolor=\color{lightgray},
+ keywordstyle=\color{winblue}\bfseries,
+ commentstyle=\color{terminalgreen},
+ stringstyle=\color{red!60!black},
+ breaklines=true,
+ frame=none,
+ xleftmargin=5pt,
+ xrightmargin=5pt,
+ showstringspaces=false,
+ columns=fullflexible,
+ keepspaces=true,
+ upquote=true
+}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.20}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=*,itemsep=2pt,topsep=3pt}
+
+\begin{document}
+\titre{TP 2 : OWASP A01 - Broken Access Control}
+\sujet{Module : Sécurité des services et applications\\Filière : Génie logiciel et intelligence artificielle}
+\enseignant{Pr. Abdelmajid \textsc{BOUSSELHAM}}
+\eleves{Yasser \textsc{NAMEZ}}
+\fairemarges
+\fairepagedegarde
+\tabledematieres
+\newpage
+
+\end{document}
