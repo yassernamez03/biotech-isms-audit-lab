@@ -2,7 +2,7 @@
 
 ## 1. General information
 - Project: Audit & test of the ISMS of a fictional vaccine-manufacturing company
-- Date: 17/11/2026
+- Date: 02/12/2026
 - Team members: Yasser Namez, Tarik Khoumri, Machnaoui Abdellatif
 - Mock-up owner (acting as client): Tarik Khoumri
 - Person running the tests: Yasser Namez
@@ -28,7 +28,7 @@ All members have read and approve this document.
 - T7: Incident response exercise (no real notification)
 
 ## 5. Time slot
-- From 17/11/2026 to 06/12/2026
+- From 02/12/2026 to 06/12/2026
 
 ## 6. Limits (what is forbidden)
 - Fictional data only: no real personal, medical or company data
@@ -41,6 +41,6 @@ All members have read and approve this document.
 ## 7. Validation
 | Member | Role | Approved (date) |
 |---|---|---|
-| Yasser Namez | Tester | 17/11/2026 |
-| Tarik Khoumri | Mock-up owner (client) | 17/11/2026 |
-| Machnaoui Abdellatif | Verifier | 17/11/2026 |
+| Yasser Namez | Tester | 02/12/2026 |
+| Tarik Khoumri | Mock-up owner (client) | 02/12/2026 |
+| Machnaoui Abdellatif | Verifier | 02/12/2026 |
