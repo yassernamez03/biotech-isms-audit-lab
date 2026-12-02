@@ -14,10 +14,10 @@ Date / time: 06/12/26 17:43 GMT
 - [x] 10_resultats.md matches the evidence files
 
 ## Remarks / differences found
-...
+No differences found. Observed values match the evidence files. NC-01 was corrected and successfully retested.
 
 ## Conclusion
 [x] I confirm the observed values in 10_resultats.md match the evidence.
-[x] I found differences (listed above).
+[ ] I found differences (listed above).
 
-Signature (name): Machnaoui
+Signature (name): Machnaoui Abdellatif
