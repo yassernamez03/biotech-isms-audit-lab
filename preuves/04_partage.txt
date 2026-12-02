@@ -1,0 +1,4 @@
+GET http://rd:8080/share (identity: demo-lab)
+HTTP 200 {"study": "STUDY-001", "status": "in_progress"}
+GET http://rd:8080/share (identity: demo-it)
+HTTP 403 {"error": "forbidden"}

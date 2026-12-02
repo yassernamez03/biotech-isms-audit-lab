@@ -1,0 +1,8 @@
+GET http://localhost:8080/rd (identity: -)
+HTTP 401 {"error": "authentication required"}
+GET http://localhost:8080/rd (identity: demo-rd)
+HTTP 200 {"study": "STUDY-001", "result": "FICTIONAL-CONFIDENTIAL", "status": "in_progress"}
+GET http://rd:8080/rd (identity: demo-lab)
+HTTP 403 {"error": "forbidden"}
+GET http://rd:8080/rd (identity: demo-it)
+HTTP 403 {"error": "forbidden"}

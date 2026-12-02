@@ -1,0 +1,10 @@
+GET http://localhost:8080/labels (identity: demo-production)
+HTTP 200 {"lot": "LOT-001", "label": "VALIDATED"}
+POST http://localhost:8080/labels (identity: demo-production)
+HTTP 403 {"error": "forbidden"}
+GET http://localhost:8080/labels (identity: demo-production)
+HTTP 200 {"lot": "LOT-001", "label": "VALIDATED"}
+POST http://localhost:8080/labels (identity: demo-quality)
+HTTP 200 {"lot": "LOT-001", "label": "HOLD"}
+GET http://localhost:8080/labels (identity: demo-production)
+HTTP 200 {"lot": "LOT-001", "label": "HOLD"}

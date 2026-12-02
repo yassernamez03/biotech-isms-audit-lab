@@ -1,0 +1,10 @@
+{"time": "2026-12-02T21:13:01.098485+00:00", "service": "rd", "role": "anonymous", "method": "GET", "path": "/health", "status": 200}
+{"time": "2026-12-02T21:15:49.820978+00:00", "service": "rd", "role": "lab", "method": "GET", "path": "/rd", "status": 200}
+{"time": "2026-12-02T21:15:50.165742+00:00", "service": "rd", "role": "it", "method": "GET", "path": "/rd", "status": 200}
+{"time": "2026-12-02T21:17:08.193685+00:00", "service": "rd", "role": "anonymous", "method": "GET", "path": "/rd", "status": 401}
+{"time": "2026-12-02T21:17:08.342722+00:00", "service": "rd", "role": "rd", "method": "GET", "path": "/rd", "status": 200}
+{"time": "2026-12-02T21:17:08.498457+00:00", "service": "rd", "role": "lab", "method": "GET", "path": "/rd", "status": 403}
+{"time": "2026-12-02T21:17:08.657514+00:00", "service": "rd", "role": "it", "method": "GET", "path": "/rd", "status": 403}
+{"time": "2026-12-02T21:18:13.355344+00:00", "service": "rd", "role": "lab", "method": "GET", "path": "/share", "status": 200}
+{"time": "2026-12-02T21:18:13.504102+00:00", "service": "rd", "role": "it", "method": "GET", "path": "/share", "status": 403}
+{"time": "2026-12-02T21:18:51.610950+00:00", "service": "rd", "role": "anonymous", "method": "GET", "path": "/health", "status": 200}

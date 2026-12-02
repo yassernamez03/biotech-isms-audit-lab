@@ -1,0 +1,4 @@
+GET http://rd:8080/rd (identity: demo-lab)
+HTTP 200 {"study": "STUDY-001", "result": "FICTIONAL-CONFIDENTIAL", "status": "in_progress"}
+GET http://rd:8080/rd (identity: demo-it)
+HTTP 200 {"study": "STUDY-001", "result": "FICTIONAL-CONFIDENTIAL", "status": "in_progress"}

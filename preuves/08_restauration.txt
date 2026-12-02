@@ -1,0 +1,18 @@
+Hash before:
+e0c734ed7e2c162753b6ea610636248b5bd71839db4c0a9ed8692f5c4e85ec52  preuves/lot_backup.json
+ Container biotech-isms-audit-lab-prod-1 Stopping 
+ Container biotech-isms-audit-lab-prod-1 Stopped 
+ Container biotech-isms-audit-lab-prod-run-356eb71571a0 Creating 
+ Container biotech-isms-audit-lab-prod-run-356eb71571a0 Created 
+ Container biotech-isms-audit-lab-prod-run-2c5d1853ebff Creating 
+ Container biotech-isms-audit-lab-prod-run-2c5d1853ebff Created 
+ Container biotech-isms-audit-lab-prod-1 Starting 
+ Container biotech-isms-audit-lab-prod-1 Started 
+GET http://localhost:8080/health (identity: -)
+HTTP 200 {"service": "prod", "status": "up"}
+Measured RTO (s): 11
+Hash after:
+e0c734ed7e2c162753b6ea610636248b5bd71839db4c0a9ed8692f5c4e85ec52  preuves/lot_restored.json
+OK: restored content identical
+GET http://localhost:8080/labels (identity: demo-production)
+HTTP 200 {"lot": "LOT-001", "label": "VALIDATED"}

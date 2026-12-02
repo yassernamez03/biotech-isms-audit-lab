@@ -1,0 +1,8 @@
+{"time": "2026-12-02T21:17:08.498457+00:00", "service": "rd", "role": "lab", "method": "GET", "path": "/rd", "status": 403}
+{"time": "2026-12-02T21:17:08.657514+00:00", "service": "rd", "role": "it", "method": "GET", "path": "/rd", "status": 403}
+{"time": "2026-12-02T21:18:13.504102+00:00", "service": "rd", "role": "it", "method": "GET", "path": "/share", "status": 403}
+{"time": "2026-12-02T21:19:22.663986+00:00", "service": "prod", "role": "production", "method": "POST", "path": "/labels", "status": 403}
+{"time": "2026-12-02T21:19:23.003762+00:00", "service": "prod", "role": "quality", "method": "POST", "path": "/labels", "status": 200}
+{"time": "2026-12-02T21:20:03.336574+00:00", "service": "prod", "role": "quality", "method": "POST", "path": "/labels", "status": 200}
+{"time": "2026-12-02T21:20:24.128972+00:00", "service": "prod", "role": "quality", "method": "POST", "path": "/labels", "status": 200}
+OK: no demo token in audit logs

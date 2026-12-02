@@ -1,0 +1,9 @@
+Production IP: 172.18.0.2
+/biotech-isms-audit-lab-partner-1 biotech-isms-audit-lab_rdnet 
+/biotech-isms-audit-lab-prod-1 biotech-isms-audit-lab_prodnet 
+GET http://localhost:8080/health (identity: -)
+HTTP 200 {"service": "prod", "status": "up"}
+GET http://rd:8080/health (identity: -)
+HTTP 200 {"service": "rd", "status": "up"}
+GET http://172.18.0.2:8080/health (identity: -)
+NETWORK ERROR: <urlopen error [Errno 101] Network is unreachable>

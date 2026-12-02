@@ -1,13 +1,13 @@
 # INC-01: Fictional exercise
-- Date / time of detection: [time from the T1 log]
-- Event: unauthorized R&D access in the initial version of the lab.
-- Data concerned: fictional research result, no real personal data.
-- Potential impact in a real company: loss of confidentiality, damage to trust, contractual risks.
-- Containment / fix: enable RD_STRICT=1; verify the T1 refusals.
-- Evidence: 02_rd_avant.txt, 03_rd_apres.txt, 07_rd_audit.jsonl.
-- Owner: [member playing the CISO]; IT department in charge of fixing.
-- Escalation: CISO -> management -> legal; decision and time: [to complete].
-- Notification: exercise only; legal would check Law 09-08/CNDP, Law 05-20/DGSSI,
-  GDPR if applicable, contracts and insurance; no external sending.
-- Closure: [retest result and group decision].
-- Prevention: least privilege, review of access rights and supplier control.
+- Date / time of detection: 2026-12-02T21:15:49.820978+00:00 (UTC), first unauthorized HTTP 200 on /rd for roles "lab" and "it" in the audit log (07_rd_audit.jsonl)
+- Event: unauthorized R&D access in the initial version of the lab (RD_STRICT=0). The laboratory and IT contractor roles could read the full confidential study result (STUDY-001). Simulated misconfiguration, opened as NC-01.
+- Data concerned: fictional research result (FICTIONAL-CONFIDENTIAL), no real personal data.
+- Potential impact in a real company: loss of confidentiality of R&D results, damage to trust, contractual risks, possible regulatory exposure.
+- Containment / fix: R&D service recreated with RD_STRICT=1 (only the "rd" role allowed on /rd).
+- Retest (2026-12-02T21:17:08.498457+00:00 UTC): anonymous = 401, rd role = 200, lab role = 403, IT contractor = 403. All four results match the expected criteria. Note: the first health check right after recreation returned "connection refused" (service still starting); the retest ran once the service was up.
+- Evidence: 02_rd_avant.txt, 03_rd_apres.txt, 07_rd_audit.jsonl, screenshots 02 and 03.
+- Owner: Machnaoui Abdellatif (acting CISO); fix applied by Yasser Namez (acting IT department).
+- Escalation: CISO -> management (Tarik Khoumri) -> legal; decision and time: Management (Tarik Khoumri) reviewed the incident report, approved the fix and accepted the retest results; no external notification, as this is a fictional exercise. Decision recorded at 2026-12-02 21:29 UTC.
+- Notification: exercise only; legal would check Law 09-08/CNDP, Law 05-20/DGSSI, GDPR if applicable, contracts and insurance; no external sending.
+- Closure: NC-01 closed. Before/after evidence shows the access-control gap is corrected. Decision of the group: the group accepts the corrective action and closes NC-01; follow-up actions (individual authentication, periodic access review, supplier control) are added to the improvement plan (PACS).
+- Prevention: least privilege, periodic review of access rights, supplier and laboratory control, individual authentication instead of shared demo tokens.
