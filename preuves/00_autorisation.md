@@ -2,11 +2,11 @@
 
 ## 1. General information
 - Project: Audit & test of the ISMS of a fictional vaccine-manufacturing company
-- Date: [02/12/2026]
-- Team members: [Name 1], [Name 2], [Name 3], [Name 4]
-- Mock-up owner (acting as client): [Name]
-- Person running the tests: [Name]
-- Person verifying the results: [Name] (must be a different person)
+- Date: 17/11/2026
+- Team members: Yasser Namez, Tarik Khoumri, Machnaoui Abdellatif
+- Mock-up owner (acting as client): Tarik Khoumri
+- Person running the tests: Yasser Namez
+- Person verifying the results: Machnaoui Abdellatif (different from the tester)
 
 ## 2. Authorization
 The owner authorizes the team to run the tests T1 to T7 described below,
@@ -28,7 +28,7 @@ All members have read and approve this document.
 - T7: Incident response exercise (no real notification)
 
 ## 5. Time slot
-- From [03/12/2026] to [06/12/2026]
+- From 17/11/2026 to 06/12/2026
 
 ## 6. Limits (what is forbidden)
 - Fictional data only: no real personal, medical or company data
@@ -41,7 +41,6 @@ All members have read and approve this document.
 ## 7. Validation
 | Member | Role | Approved (date) |
 |---|---|---|
-| [Name 1] | [Tester] | [02/12/2026] |
-| [Name 2] | [Verifier] | [02/12/2026] |
-| [Name 3] | [Member] | [02/12/2026] |
-| [Name 4] | [Member] | [02/12/2026] |
+| Yasser Namez | Tester | 17/11/2026 |
+| Tarik Khoumri | Mock-up owner (client) | 17/11/2026 |
+| Machnaoui Abdellatif | Verifier | 17/11/2026 |
