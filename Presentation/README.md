@@ -1,6 +1,6 @@
 # Présentation de l'AP Audit SGSI
 
-Présentation Slidev de 12 diapositives, prévue pour environ 10 minutes. Le navigateur conserve les étapes d'animation et les notes orales en français. Les exports PDF et PowerPoint montrent l'état final de chaque diapositive ; le PPTX standard contient des images de diapositives, pas des formes éditables.
+Présentation Slidev de 12 diapositives avec notes orales en français. Le script fourni pour les diapositives 7–12 vise environ 15 minutes. Le navigateur conserve les étapes d'animation et les notes orales. Les exports PDF et PowerPoint montrent l'état final de chaque diapositive ; le PPTX standard contient des images de diapositives, pas des formes éditables.
 
 ## Utilisation
 
@@ -13,7 +13,7 @@ npm run dev
 
 Ouvrir l'adresse locale indiquée par Slidev. Le mode présentateur est accessible par la barre de navigation ou par `/presenter/` ; il affiche les notes et le chronomètre. Espace ou flèche droite avancent d'un clic ; flèche gauche revient en arrière. Le projet fonctionne sans CDN ni API externe après installation des dépendances.
 
-Répartition suggérée : Tarik (slides 1–4 et 12), Machnaoui (5 et 10–11), Yasser (6–9). Les indications de temps, de clic et de transition sont dans les notes de chaque diapositive.
+Répartition suggérée pour les diapositives 1–6 : Tarik (1–4), Machnaoui (5) et Yasser (6). Le script des diapositives 7–12 ne précise pas d'intervenant. Les indications de temps, de clic et de transition sont dans les notes de chaque diapositive.
 
 ## Construction et exports
 
